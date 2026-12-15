@@ -1,5 +1,5 @@
 // Naikkan angka versi ini setiap kali file aplikasi diganti, supaya HP mengambil pembaruan.
-const CACHE = "salatan-v2";
+const CACHE = "salatan-v3";
 const ASSETS = ["./","index.html","app.html","style.css","app.js","react.min.js","react-dom.min.js","manifest.webmanifest","favicon.svg","icon-192.png","icon-512.png","icon-maskable-512.png","apple-touch-icon.png"];
 
 self.addEventListener("install", (e) => {
