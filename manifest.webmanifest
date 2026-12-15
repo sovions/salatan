@@ -8,8 +8,8 @@
   "id": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#e2e8f0",
-  "theme_color": "#e2e8f0",
+  "background_color": "#065f46",
+  "theme_color": "#065f46",
   "icons": [
     {
       "src": "icon-192.png",
