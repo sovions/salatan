@@ -1,6 +1,6 @@
 // Naikkan angka versi ini setiap kali file aplikasi diganti, supaya HP mengambil pembaruan.
-const CACHE = "sholat-tracker-v1";
-const ASSETS = ["./","index.html","style.css","app.js","react.min.js","react-dom.min.js","manifest.webmanifest","favicon.svg","icon-192.png","icon-512.png","icon-maskable-512.png","apple-touch-icon.png"];
+const CACHE = "salatan-v2";
+const ASSETS = ["./","index.html","app.html","style.css","app.js","react.min.js","react-dom.min.js","manifest.webmanifest","favicon.svg","icon-192.png","icon-512.png","icon-maskable-512.png","apple-touch-icon.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));

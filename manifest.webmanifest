@@ -1,9 +1,9 @@
 {
-  "name": "Sholat Tracker",
-  "short_name": "Sholat",
+  "name": "Salatan · Catatan Sholat Harian",
+  "short_name": "Salatan",
   "description": "Pencatat sholat wajib dan sunnah harian, lengkap dengan statistik dan qodho.",
   "lang": "id",
-  "start_url": "./",
+  "start_url": "./app.html",
   "scope": "./",
   "id": "./",
   "display": "standalone",
